@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0e1a">
+  <title>AI宇宙 - 探索人工智能的星辰大海</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="stars2" aria-hidden="true"></div>
+  <div class="stars3" aria-hidden="true"></div>
+
+  <div id="app" class="app">
+    <div class="cosmos-deco" aria-hidden="true">
+      <div class="bg-orbit bg-orbit--1"></div>
+      <div class="bg-orbit bg-orbit--2"></div>
+      <div class="bg-orbit bg-orbit--3"></div>
+      <span class="bg-planet bg-planet--1"></span>
+      <span class="bg-planet bg-planet--2"></span>
+      <span class="bg-planet bg-planet--3"></span>
+      <span class="bg-planet bg-planet--4"></span>
+      <span class="bg-planet bg-planet--5"></span>
+    </div>
+    <!-- 首页 -->
+    <section id="screen-home" class="screen active">
+      <div class="screen-content home-content">
+        <h1 class="title-glow">AI宇宙</h1>
+        <p class="subtitle">探索人工智能的星辰大海</p>
+        <p class="tagline">像玩游戏一样，轻松学会 AI 知识</p>
+        <button class="btn btn-primary btn-large" data-action="go" data-target="map">
+          开始探索
+          <span class="btn-icon">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 学习地图 -->
+    <section id="screen-map" class="screen screen--map">
+      <header class="top-bar">
+        <button class="btn-back" data-action="go" data-target="home">←</button>
+        <h2>AI觉醒星</h2>
+        <div class="xp-badge"><span id="total-xp">0</span> XP</div>
+      </header>
+      <div class="map-body">
+        <div class="map-scroll">
+          <div class="map-nebula map-nebula--1" aria-hidden="true"></div>
+          <div class="map-nebula map-nebula--2" aria-hidden="true"></div>
+          <div class="map-header">
+            <p class="map-header-desc">逐步解锁 AI 认知之旅</p>
+          </div>
+          <div class="map-path">
+            <svg class="map-route" aria-hidden="true" viewBox="0 0 100 1080" preserveAspectRatio="none">
+              <path class="map-route-line map-route-line--done" d="M 24 44 C 24 92, 76 92, 76 140" />
+              <path class="map-route-line map-route-line--active" d="M 76 140 C 76 188, 24 188, 24 236" />
+              <path class="map-route-line map-route-line--locked" d="M 24 236 C 24 284, 76 284, 76 332 C 76 380, 24 380, 24 428 C 24 476, 76 476, 76 524 C 76 572, 24 572, 24 620 C 24 668, 76 668, 76 716 C 76 764, 24 764, 24 812 C 24 860, 76 860, 76 908 C 76 956, 24 956, 24 1004" />
+            </svg>
+            <ol class="map-nodes">
+              <li class="map-node-slot map-node-slot--left" style="top: 8px">
+                <span class="map-deco map-deco--orbit" aria-hidden="true"></span>
+                <button type="button" class="map-node map-node--completed" data-map-node="1" data-map-state="completed" aria-label="单元1 初次连接 已完成">
+                  <span class="map-node-circle">
+                    <span class="map-node-icon">🔗</span>
+                    <span class="map-node-check" aria-hidden="true">✓</span>
+                  </span>
+                  <span class="map-node-name">初次连接</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--right" style="top: 104px">
+                <span class="map-deco map-deco--ship" aria-hidden="true">🚀</span>
+                <button type="button" class="map-node map-node--active" data-map-node="2" data-map-state="active" aria-label="单元2 AI是谁 当前">
+                  <span class="map-node-tag">当前</span>
+                  <span class="map-node-circle">
+                    <span class="map-node-icon">🤖</span>
+                  </span>
+                  <span class="map-node-name">AI是谁</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--left" style="top: 200px">
+                <button type="button" class="map-node map-node--locked" data-map-node="3" data-map-state="locked" aria-label="单元3 能力放大器 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">⚡</span>
+                  </span>
+                  <span class="map-node-name">能力放大器</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--right" style="top: 296px">
+                <span class="map-deco map-deco--planet" aria-hidden="true"></span>
+                <button type="button" class="map-node map-node--locked" data-map-node="4" data-map-state="locked" aria-label="单元4 AI会犯错 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">⚠️</span>
+                  </span>
+                  <span class="map-node-name">AI会犯错</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--left" style="top: 392px">
+                <button type="button" class="map-node map-node--locked" data-map-node="5" data-map-state="locked" aria-label="单元5 驾驭AI 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">🎯</span>
+                  </span>
+                  <span class="map-node-name">驾驭AI</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--right" style="top: 488px">
+                <button type="button" class="map-node map-node--locked" data-map-node="6" data-map-state="locked" aria-label="单元6 第一次召唤 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">✨</span>
+                  </span>
+                  <span class="map-node-name">第一次召唤</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--left" style="top: 584px">
+                <span class="map-deco map-deco--orbit map-deco--orbit-sm" aria-hidden="true"></span>
+                <button type="button" class="map-node map-node--locked" data-map-node="7" data-map-state="locked" aria-label="单元7 和AI说话 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">💬</span>
+                  </span>
+                  <span class="map-node-name">和AI说话</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--right" style="top: 680px">
+                <button type="button" class="map-node map-node--locked" data-map-node="8" data-map-state="locked" aria-label="单元8 AI为什么听不懂 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">❓</span>
+                  </span>
+                  <span class="map-node-name">AI为什么听不懂</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--left" style="top: 776px">
+                <button type="button" class="map-node map-node--locked" data-map-node="9" data-map-state="locked" aria-label="单元9 AI协作术 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">🤝</span>
+                  </span>
+                  <span class="map-node-name">AI协作术</span>
+                </button>
+              </li>
+              <li class="map-node-slot map-node-slot--right" style="top: 872px">
+                <span class="map-deco map-deco--planet map-deco--planet-purple" aria-hidden="true"></span>
+                <button type="button" class="map-node map-node--locked" data-map-node="10" data-map-state="locked" aria-label="单元10 AI觉醒 未解锁">
+                  <span class="map-node-circle">
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">🌟</span>
+                  </span>
+                  <span class="map-node-name">AI觉醒</span>
+                </button>
+              </li>
+            </ol>
+          </div>
+        </div>
+        <div class="map-footer">
+          <button class="btn btn-primary btn-large map-enter-btn" data-action="enter-current-unit">
+            进入当前单元
+          </button>
+        </div>
+      </div>
+      <div id="map-toast" class="map-toast" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- 章节介绍 -->
+    <section id="screen-intro" class="screen">
+      <header class="top-bar">
+        <button class="btn-back" data-action="go" data-target="map">←</button>
+        <h2>章节介绍</h2>
+      </header>
+      <div class="screen-content intro-content">
+        <div class="chapter-card">
+          <div class="chapter-icon">🤖</div>
+          <h3 id="chapter-title">AI 基础入门</h3>
+          <p id="chapter-desc" class="chapter-desc">
+            了解人工智能的基本概念，开启你的 AI 探索之旅。
+          </p>
+          <div class="chapter-meta">
+            <span id="chapter-meta-count" class="meta-item">📝 20 道题目</span>
+            <span class="meta-item">⏱ 约 15 分钟</span>
+            <span id="chapter-meta-xp" class="meta-item">⭐ +200 XP</span>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-large" data-action="start-chapter">
+          开始学习
+          <span class="btn-icon">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 答题页 -->
+    <section id="screen-question" class="screen">
+      <header class="top-bar">
+        <button class="btn-back" data-action="go" data-target="intro">←</button>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <span id="progress-text" class="progress-text">1 / 3</span>
+        </div>
+      </header>
+      <div class="screen-content question-content">
+        <p id="unit-name" class="unit-name"></p>
+        <div class="question-card">
+          <span id="question-type" class="question-label">单选题</span>
+          <h3 id="question-text" class="question-text"></h3>
+        </div>
+        <div id="options-list" class="options-list"></div>
+        <button id="btn-submit" class="btn btn-primary btn-large" disabled>
+          提交答案
+        </button>
+      </div>
+    </section>
+
+    <!-- 结果页 -->
+    <section id="screen-result" class="screen">
+      <div class="screen-content result-content">
+        <div id="result-icon" class="result-icon"></div>
+        <h3 id="result-title" class="result-title"></h3>
+        <p id="result-message" class="result-message"></p>
+        <p id="result-correct-answer" class="result-correct-answer"></p>
+        <div id="result-xp" class="result-xp"></div>
+        <div class="explanation-card">
+          <h4>📖 解析</h4>
+          <p id="explanation-text"></p>
+        </div>
+        <button id="btn-next" class="btn btn-primary btn-large">
+          下一题
+        </button>
+      </div>
+    </section>
+
+    <!-- 章节完成页 -->
+    <section id="screen-complete" class="screen">
+      <div class="screen-content complete-content">
+        <div class="confetti" aria-hidden="true"></div>
+        <div class="complete-icon">🏆</div>
+        <h2 class="title-glow">单元完成！</h2>
+        <p class="complete-subtitle" id="complete-unit-name">你已成功通关</p>
+        <div class="stats-card">
+          <div class="stat-item">
+            <span class="stat-value" id="correct-count">0</span>
+            <span class="stat-label">答对 / 标准题</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="total-count">0</span>
+            <span class="stat-label">有标准答案题数</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="earned-xp">0</span>
+            <span class="stat-label">获得 XP</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="accuracy">0%</span>
+            <span class="stat-label">正确率</span>
+          </div>
+        </div>
+        <div class="complete-actions">
+          <button id="btn-next-unit" class="btn btn-primary btn-large" style="display: none">
+            继续下一单元
+          </button>
+          <button class="btn btn-primary btn-large" data-action="go" data-target="map">
+            返回学习地图
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI觉醒仪式页（第10单元专属） -->
+    <section id="screen-awakening" class="screen">
+      <div class="screen-content awakening-content">
+        <div class="awakening-fx" aria-hidden="true">
+          <span class="awakening-particle awakening-particle--1"></span>
+          <span class="awakening-particle awakening-particle--2"></span>
+          <span class="awakening-particle awakening-particle--3"></span>
+          <span class="awakening-particle awakening-particle--4"></span>
+          <span class="awakening-particle awakening-particle--5"></span>
+        </div>
+        <div class="awakening-hero">
+          <div class="awakening-icon">🌟</div>
+          <h2 class="awakening-title title-glow">恭喜你，完成 AI觉醒星</h2>
+          <p class="awakening-subtitle">你已经走完了 AI宇宙第一阶段的探索。</p>
+        </div>
+        <div class="awakening-card awakening-encourage">
+          <p>从「初次连接」到「AI觉醒」，你已经完成了 10 个单元、200 道题的探索。</p>
+          <p>你不只是学完了一组 AI 概念，你已经开始建立属于自己的 AI 认知地图。</p>
+          <p>AI 不是冰冷的工具，也不只是人工智能的缩写。</p>
+          <p>在 AI宇宙里，AI 也代表着一种新的连接：</p>
+          <p class="awakening-love-lines">爱自己，<br>爱学习，<br>爱工作，<br>爱生活，<br>爱这个正在变化的世界。</p>
+          <p>无论你是为了转行、工作提效、创业探索，还是只是想跟上这个时代，你都已经迈出了非常重要的一步。</p>
+        </div>
+        <div class="awakening-card awakening-form-card">
+          <h3 class="awakening-form-title">生成你的觉醒者档案</h3>
+          <label class="awakening-label" for="awakening-nickname">你的称呼 / 昵称</label>
+          <input id="awakening-nickname" class="awakening-input" type="text" maxlength="20" placeholder="例如：刀刀" autocomplete="nickname">
+          <label class="awakening-label" for="awakening-reason">你为什么想学习 AI？</label>
+          <input id="awakening-reason" class="awakening-input" type="text" maxlength="80" placeholder="例如：我想转型 AI 产品经理 / 我想提升工作效率 / 我想了解未来趋势">
+          <button id="btn-generate-awakening" type="button" class="btn btn-awakening-secondary">
+            生成觉醒寄语
+          </button>
+        </div>
+        <div id="awakening-message-wrap" class="awakening-card awakening-message-card" hidden>
+          <p id="awakening-message-text" class="awakening-message-text"></p>
+        </div>
+        <div id="awakening-survey-wrap" class="awakening-survey" hidden>
+          <a id="btn-survey" class="btn btn-primary btn-large awakening-primary-btn" href="https://example.com/survey" target="_blank" rel="noopener noreferrer">
+            完善我的觉醒者档案
+          </a>
+          <p class="awakening-survey-note">你的反馈会帮助我们继续优化 AI宇宙。后续我们会优先邀请完成档案的用户参与新章节内测。</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/csv.js"></script>
+  <script src="./js/questions.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

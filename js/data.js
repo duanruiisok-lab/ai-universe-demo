@@ -1,6 +1,13 @@
 const XP_PER_QUESTION = 10;
 const STORAGE_KEY = "ai-universe-progress-v1";
 const CSV_PATH = "./data/questions/ai_universe_questions.csv";
+const FIRST_UNIT_ID = 1;
+const FIRST_UNIT_CARDS_PATH = "./data/cards/large_model_cards.json";
+const FIRST_UNIT_QUESTIONS_PATH = "./data/questions/first_unit_v2.json";
+const FIRST_UNIT_TASK_PATH = "./data/tasks/large_model_task.json";
+const FIRST_UNIT_PASS_SCORE = 80;
+/** V2 第一章当前仅开放第一单元 */
+const MAX_OPEN_UNIT_ID = 1;
 const AWAKENING_UNIT_ID = 10;
 const AWAKENING_SURVEY_URL = "https://wj.qq.com/s2/27088798/c5e6/";
 /** 设为 true 时启动后解锁全部单元（仅本地体验用，上线前改回 false） */

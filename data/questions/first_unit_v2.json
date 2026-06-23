@@ -1,0 +1,145 @@
+{
+  "unitId": 1,
+  "unitTitle": "什么是大模型",
+  "chapter": "AI基础认知",
+  "scorePerQuestion": 10,
+  "passScore": 80,
+  "questions": [
+    {
+      "id": 1,
+      "number": 1,
+      "type": "单选",
+      "text": "以下哪个描述最符合「大模型」？",
+      "options": [
+        { "letter": "A", "text": "储存海量资料并提供搜索的数据库" },
+        { "letter": "B", "text": "专门搜索互联网内容并反馈给用户的工具" },
+        { "letter": "C", "text": "自动保存文件的软件" },
+        { "letter": "D", "text": "能够理解语言、分析问题并进行推理的智能系统" }
+      ],
+      "correctAnswer": "D",
+      "explanation": "大模型具备理解、推理和生成能力"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "type": "单选",
+      "text": "以下关于大模型的说法，正确的是？",
+      "options": [
+        { "letter": "A", "text": "大模型只能回答固定问题" },
+        { "letter": "B", "text": "大模型回答问题一定比人更出色" },
+        { "letter": "C", "text": "大模型本质上是搜索引擎" },
+        { "letter": "D", "text": "大模型能够根据已有知识进行预测和推理" }
+      ],
+      "correctAnswer": "D",
+      "explanation": "核心能力是预测与推理"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "type": "单选",
+      "text": "你让AI帮你写营销方案，但结果很一般。最可能的问题是？",
+      "options": [
+        { "letter": "A", "text": "AI能力不够" },
+        { "letter": "B", "text": "网络不好" },
+        { "letter": "C", "text": "你的需求描述不够清晰" },
+        { "letter": "D", "text": "软件版本太旧" }
+      ],
+      "correctAnswer": "C",
+      "explanation": "输入质量影响输出质量"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "type": "单选",
+      "text": "关于AI与人的关系，哪项更合理？",
+      "options": [
+        { "letter": "A", "text": "AI会完全替代所有职业" },
+        { "letter": "B", "text": "AI只能写文章" },
+        { "letter": "C", "text": "AI能提高效率但仍需要人负责判断和决策" },
+        { "letter": "D", "text": "AI未来一定比所有人聪明" }
+      ],
+      "correctAnswer": "C",
+      "explanation": "AI是工具不是责任主体"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "type": "单选",
+      "text": "老板要求分析销量下降原因，哪种提问更适合AI？",
+      "options": [
+        { "letter": "A", "text": "帮我分析一下" },
+        { "letter": "B", "text": "最近销量下降了" },
+        { "letter": "C", "text": "根据近三个月销量数据分析原因并给出排查思路" },
+        { "letter": "D", "text": "直接告诉我公司未来战略" }
+      ],
+      "correctAnswer": "C",
+      "explanation": "具体问题获得更好结果"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "type": "多选",
+      "text": "哪些因素会导致不同大模型给出不同答案？",
+      "options": [
+        { "letter": "A", "text": "训练数据不同" },
+        { "letter": "B", "text": "模型能力侧重点不同" },
+        { "letter": "C", "text": "推理方式不同" },
+        { "letter": "D", "text": "产品定位不同" },
+        { "letter": "E", "text": "用户提问方式不同" }
+      ],
+      "correctAnswer": "A,B,C,D,E",
+      "explanation": "模型和提问都会影响结果"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "type": "判断",
+      "text": "我给大模型提供的信息越多，大模型推理结果就一定越准确。",
+      "options": [
+        { "letter": "A", "text": "正确" },
+        { "letter": "B", "text": "错误" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "信息多不等于信息有效"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "type": "判断",
+      "text": "只要使用能力足够强的大模型，就不需要认真描述需求。",
+      "options": [
+        { "letter": "A", "text": "正确" },
+        { "letter": "B", "text": "错误" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "需求表达仍然重要"
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "type": "单选",
+      "text": "以下哪种提问方式最容易获得高质量学习计划？",
+      "options": [
+        { "letter": "A", "text": "我想学AI，请给我制定一个学习计划，最好详细一点。" },
+        { "letter": "B", "text": "我是大三学生，想学习AI，未来希望进入AI相关岗位，请帮我制定一个学习计划。" },
+        { "letter": "C", "text": "我是单身女性，目前一个人在上海，最近想学习AI，请给我一个适合我的学习路径。" },
+        { "letter": "D", "text": "我是一名企业中层管理者，每天有1小时学习时间，希望3个月内掌握AI办公自动化和工作流设计基础，请按周制定学习计划，并列出每周目标、实践任务和检验方式。" }
+      ],
+      "correctAnswer": "D",
+      "explanation": "D提供了身份背景、学习时间、学习周期、学习目标、重点方向和输出要求，因此AI更容易生成可执行计划。A信息太笼统，B有一定背景但目标不够具体，C包含较多与学习目标无关的信息。"
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "type": "填空",
+      "text": "请补全：大模型本质上是一种智能______工具，它能够理解语言、分析问题，并进行一定程度的______。",
+      "blankCount": 2,
+      "acceptableAnswers": [
+        ["推理"],
+        ["推理", "推理工具", "推理能力", "智能推理"]
+      ],
+      "correctAnswer": "推理；推理",
+      "explanation": "核心能力是推理"
+    }
+  ]
+}

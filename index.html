@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0a0e1a">
-  <title>AI宇宙 - 探索人工智能的星辰大海</title>
+  <title>AI职业技能训练营</title>
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
@@ -26,11 +26,10 @@
     <!-- 首页 -->
     <section id="screen-home" class="screen active">
       <div class="screen-content home-content">
-        <h1 class="title-glow">AI宇宙</h1>
-        <p class="subtitle">探索人工智能的星辰大海</p>
-        <p class="tagline">像玩游戏一样，轻松学会 AI 知识</p>
+        <h1 class="title-glow">AI职业技能训练营</h1>
+        <p class="subtitle">从零基础开始，用知识卡、训练题和实践作业，系统掌握AI工作能力。</p>
         <button class="btn btn-primary btn-large" data-action="go" data-target="map">
-          开始探索
+          开始学习
           <span class="btn-icon">→</span>
         </button>
       </div>
@@ -40,7 +39,7 @@
     <section id="screen-map" class="screen screen--map">
       <header class="top-bar">
         <button class="btn-back" data-action="go" data-target="home">←</button>
-        <h2>AI觉醒星</h2>
+        <h2>第一章：AI基础认知</h2>
         <div class="xp-badge"><span id="total-xp">0</span> XP</div>
       </header>
       <div class="map-body">
@@ -59,53 +58,53 @@
             <ol class="map-nodes">
               <li class="map-node-slot map-node-slot--left" style="top: 8px">
                 <span class="map-deco map-deco--orbit" aria-hidden="true"></span>
-                <button type="button" class="map-node map-node--completed" data-map-node="1" data-map-state="completed" aria-label="单元1 初次连接 已完成">
+                <button type="button" class="map-node map-node--active" data-map-node="1" data-map-state="active" aria-label="第一单元 什么是大模型 当前">
+                  <span class="map-node-tag">当前</span>
                   <span class="map-node-circle">
                     <span class="map-node-icon">🔗</span>
-                    <span class="map-node-check" aria-hidden="true">✓</span>
                   </span>
-                  <span class="map-node-name">初次连接</span>
+                  <span class="map-node-name">什么是大模型</span>
                 </button>
               </li>
               <li class="map-node-slot map-node-slot--right" style="top: 104px">
                 <span class="map-deco map-deco--ship" aria-hidden="true">🚀</span>
-                <button type="button" class="map-node map-node--active" data-map-node="2" data-map-state="active" aria-label="单元2 AI是谁 当前">
-                  <span class="map-node-tag">当前</span>
+                <button type="button" class="map-node map-node--locked" data-map-node="2" data-map-state="locked" aria-label="第二单元 什么是Prompt 未解锁">
                   <span class="map-node-circle">
-                    <span class="map-node-icon">🤖</span>
+                    <span class="map-node-lock" aria-hidden="true">🔒</span>
+                    <span class="map-node-icon">💬</span>
                   </span>
-                  <span class="map-node-name">AI是谁</span>
+                  <span class="map-node-name">什么是Prompt</span>
                 </button>
               </li>
               <li class="map-node-slot map-node-slot--left" style="top: 200px">
-                <button type="button" class="map-node map-node--locked" data-map-node="3" data-map-state="locked" aria-label="单元3 能力放大器 未解锁">
+                <button type="button" class="map-node map-node--locked" data-map-node="3" data-map-state="locked" aria-label="第三单元 如何向AI提需求 未解锁">
                   <span class="map-node-circle">
                     <span class="map-node-lock" aria-hidden="true">🔒</span>
                     <span class="map-node-icon">⚡</span>
                   </span>
-                  <span class="map-node-name">能力放大器</span>
+                  <span class="map-node-name">如何向AI提需求</span>
                 </button>
               </li>
               <li class="map-node-slot map-node-slot--right" style="top: 296px">
                 <span class="map-deco map-deco--planet" aria-hidden="true"></span>
-                <button type="button" class="map-node map-node--locked" data-map-node="4" data-map-state="locked" aria-label="单元4 AI会犯错 未解锁">
+                <button type="button" class="map-node map-node--locked" data-map-node="4" data-map-state="locked" aria-label="第四单元 AI办公基础 未解锁">
                   <span class="map-node-circle">
                     <span class="map-node-lock" aria-hidden="true">🔒</span>
                     <span class="map-node-icon">⚠️</span>
                   </span>
-                  <span class="map-node-name">AI会犯错</span>
+                  <span class="map-node-name">AI办公基础</span>
                 </button>
               </li>
               <li class="map-node-slot map-node-slot--left" style="top: 392px">
-                <button type="button" class="map-node map-node--locked" data-map-node="5" data-map-state="locked" aria-label="单元5 驾驭AI 未解锁">
+                <button type="button" class="map-node map-node--locked" data-map-node="5" data-map-state="locked" aria-label="第五单元 Agent入门 未解锁">
                   <span class="map-node-circle">
                     <span class="map-node-lock" aria-hidden="true">🔒</span>
                     <span class="map-node-icon">🎯</span>
                   </span>
-                  <span class="map-node-name">驾驭AI</span>
+                  <span class="map-node-name">Agent入门</span>
                 </button>
               </li>
-              <li class="map-node-slot map-node-slot--right" style="top: 488px">
+              <li class="map-node-slot map-node-slot--right map-node-slot--legacy" style="top: 488px" hidden>
                 <button type="button" class="map-node map-node--locked" data-map-node="6" data-map-state="locked" aria-label="单元6 第一次召唤 未解锁">
                   <span class="map-node-circle">
                     <span class="map-node-lock" aria-hidden="true">🔒</span>
@@ -114,7 +113,7 @@
                   <span class="map-node-name">第一次召唤</span>
                 </button>
               </li>
-              <li class="map-node-slot map-node-slot--left" style="top: 584px">
+              <li class="map-node-slot map-node-slot--left map-node-slot--legacy" style="top: 584px" hidden>
                 <span class="map-deco map-deco--orbit map-deco--orbit-sm" aria-hidden="true"></span>
                 <button type="button" class="map-node map-node--locked" data-map-node="7" data-map-state="locked" aria-label="单元7 和AI说话 未解锁">
                   <span class="map-node-circle">
@@ -124,7 +123,7 @@
                   <span class="map-node-name">和AI说话</span>
                 </button>
               </li>
-              <li class="map-node-slot map-node-slot--right" style="top: 680px">
+              <li class="map-node-slot map-node-slot--right map-node-slot--legacy" style="top: 680px" hidden>
                 <button type="button" class="map-node map-node--locked" data-map-node="8" data-map-state="locked" aria-label="单元8 AI为什么听不懂 未解锁">
                   <span class="map-node-circle">
                     <span class="map-node-lock" aria-hidden="true">🔒</span>
@@ -133,7 +132,7 @@
                   <span class="map-node-name">AI为什么听不懂</span>
                 </button>
               </li>
-              <li class="map-node-slot map-node-slot--left" style="top: 776px">
+              <li class="map-node-slot map-node-slot--left map-node-slot--legacy" style="top: 776px" hidden>
                 <button type="button" class="map-node map-node--locked" data-map-node="9" data-map-state="locked" aria-label="单元9 AI协作术 未解锁">
                   <span class="map-node-circle">
                     <span class="map-node-lock" aria-hidden="true">🔒</span>
@@ -142,7 +141,7 @@
                   <span class="map-node-name">AI协作术</span>
                 </button>
               </li>
-              <li class="map-node-slot map-node-slot--right" style="top: 872px">
+              <li class="map-node-slot map-node-slot--right map-node-slot--legacy" style="top: 872px" hidden>
                 <span class="map-deco map-deco--planet map-deco--planet-purple" aria-hidden="true"></span>
                 <button type="button" class="map-node map-node--locked" data-map-node="10" data-map-state="locked" aria-label="单元10 AI觉醒 未解锁">
                   <span class="map-node-circle">
@@ -190,10 +189,35 @@
       </div>
     </section>
 
+    <!-- 第一单元知识卡学习页 -->
+    <section id="screen-cards" class="screen">
+      <header class="top-bar">
+        <button class="btn-back" data-action="unit1-back-map">←</button>
+        <h2 id="cards-screen-title"></h2>
+      </header>
+      <div class="screen-content cards-content">
+        <p id="cards-chapter-label" class="cards-chapter-label"></p>
+        <p id="cards-progress" class="cards-progress">1 / 6</p>
+        <div class="knowledge-card">
+          <h3 id="card-title" class="knowledge-card-title"></h3>
+          <div id="card-body" class="knowledge-card-body"></div>
+        </div>
+        <div class="cards-nav">
+          <button id="btn-card-prev" type="button" class="btn btn-card-nav" disabled>上一张</button>
+          <button id="btn-card-next" type="button" class="btn btn-card-nav btn-card-nav--primary">下一张</button>
+          <button id="btn-start-training" type="button" class="btn btn-primary btn-large is-disabled" aria-disabled="true">
+            开始训练
+            <span class="btn-icon">→</span>
+          </button>
+        </div>
+        <div id="cards-toast" class="cards-toast" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
     <!-- 答题页 -->
     <section id="screen-question" class="screen">
       <header class="top-bar">
-        <button class="btn-back" data-action="go" data-target="intro">←</button>
+        <button id="btn-question-back" class="btn-back" data-action="go" data-target="intro">←</button>
         <div class="progress-container">
           <div class="progress-bar">
             <div id="progress-fill" class="progress-fill"></div>
@@ -204,13 +228,27 @@
       <div class="screen-content question-content">
         <p id="unit-name" class="unit-name"></p>
         <div class="question-card">
-          <span id="question-type" class="question-label">单选题</span>
+          <span id="question-type" class="question-type-badge">单选题</span>
+          <p id="unit1-multi-hint" class="unit1-multi-hint" hidden>本题为多选题，可选择多个答案。</p>
           <h3 id="question-text" class="question-text"></h3>
         </div>
         <div id="options-list" class="options-list"></div>
-        <button id="btn-submit" class="btn btn-primary btn-large" disabled>
+        <div id="fill-input-wrap" class="fill-input-wrap" hidden></div>
+        <button id="btn-submit" class="btn btn-primary btn-large">
           提交答案
         </button>
+        <div id="unit1-feedback" class="unit1-feedback" hidden>
+          <p id="unit1-feedback-status" class="unit1-feedback-status"></p>
+          <p id="unit1-feedback-correct" class="unit1-feedback-row"></p>
+          <div class="unit1-feedback-explain">
+            <h4>解析</h4>
+            <p id="unit1-feedback-explanation"></p>
+          </div>
+        </div>
+        <div id="unit1-question-nav" class="unit1-question-nav">
+          <button id="btn-unit1-prev-q" type="button" class="btn btn-card-nav">上一题</button>
+          <button id="btn-unit1-next-q" type="button" class="btn btn-card-nav is-disabled" aria-disabled="true">下一题</button>
+        </div>
       </div>
     </section>
 
@@ -228,6 +266,50 @@
         </div>
         <button id="btn-next" class="btn btn-primary btn-large">
           下一题
+        </button>
+      </div>
+    </section>
+
+    <!-- 第一单元结果汇总页 -->
+    <section id="screen-unit-summary" class="screen">
+      <header class="top-bar">
+        <button class="btn-back" data-action="unit1-back-map">←</button>
+        <h2>训练结果</h2>
+      </header>
+      <div class="screen-content unit-summary-content">
+        <div class="unit-summary-hero">
+          <p class="unit-summary-label">第一单元 · 什么是大模型</p>
+          <div id="unit-summary-score" class="unit-summary-score">0</div>
+          <p class="unit-summary-score-label">总分</p>
+          <p id="unit-summary-count" class="unit-summary-count">0 / 10 题正确</p>
+          <p id="unit-summary-pass" class="unit-summary-pass">建议复习</p>
+        </div>
+        <div id="unit-wrong-section" class="unit-wrong-section" hidden>
+          <h3 class="unit-wrong-title">错题解析</h3>
+          <div id="unit-wrong-list" class="unit-wrong-list"></div>
+        </div>
+        <button id="btn-unit-redo" type="button" class="btn btn-primary btn-large" hidden>
+          重做错题
+        </button>
+        <button id="btn-unit-task" type="button" class="btn btn-primary btn-large" hidden>
+          单元实践作业
+          <span class="btn-icon">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 第一单元实践作业页 -->
+    <section id="screen-unit-task" class="screen">
+      <header class="top-bar">
+        <button class="btn-back" data-action="unit1-back-map">←</button>
+        <h2 id="unit-task-title">单元实践作业</h2>
+      </header>
+      <div class="screen-content unit-task-content">
+        <p id="unit-task-intro" class="unit-task-intro"></p>
+        <div id="unit-task-steps" class="unit-task-steps"></div>
+        <p id="unit-task-tip" class="unit-task-tip"></p>
+        <button class="btn btn-primary btn-large" data-action="unit1-back-map">
+          返回学习地图
         </button>
       </div>
     </section>
@@ -317,6 +399,8 @@
   <script src="./js/data.js"></script>
   <script src="./js/csv.js"></script>
   <script src="./js/questions.js"></script>
+  <script src="./js/content-format.js"></script>
+  <script src="./js/unit1.js"></script>
   <script src="./js/app.js"></script>
 </body>
 </html>
